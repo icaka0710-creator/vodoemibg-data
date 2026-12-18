@@ -1,9 +1,9 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "time": "08:00",
- "updatedAt": "2026-12-17T09:07:24.157Z",
+ "updatedAt": "2026-12-18T10:02:28.285Z",
  "source": "МОСВ – Ежедневен бюлетин за състоянието на водите",
- "sourceUrl": "https://www.moew.government.bg/static/media/ups/tiny/Water%20Daily%20Bulletin/17122026_Bulletin_Daily.doc",
+ "sourceUrl": "https://www.moew.government.bg/static/media/ups/tiny/Water%20Daily%20Bulletin/18122026_Bulletin_Daily.doc",
  "dams": [
   {
    "name": "Искър",
@@ -12,9 +12,9 @@
    "availableMm3": 510.494,
    "pct": 77.91,
    "usefulPct": 74.52,
-   "inflow": 2.875,
-   "outflow": 5.945,
-   "trend": "down",
+   "inflow": 6.104,
+   "outflow": 6.104,
+   "trend": "steady",
    "history": [
     [
      "2026-10-09",
@@ -211,6 +211,10 @@
     [
      "2026-12-17",
      77.91
+    ],
+    [
+     "2026-12-18",
+     77.91
     ]
    ]
   },
@@ -218,11 +222,11 @@
    "name": "Бели Искър",
    "basin": "БДДР",
    "totalMm3": 15.08,
-   "availableMm3": 11.246,
-   "pct": 74.57,
-   "usefulPct": 71.97,
-   "inflow": 0.879,
-   "outflow": 1.061,
+   "availableMm3": 11.224,
+   "pct": 74.43,
+   "usefulPct": 71.81,
+   "inflow": 0.686,
+   "outflow": 1.039,
    "trend": "down",
    "history": [
     [
@@ -420,6 +424,10 @@
     [
      "2026-12-17",
      74.57
+    ],
+    [
+     "2026-12-18",
+     74.43
     ]
    ]
   },
@@ -427,11 +435,11 @@
    "name": "Среченска бара",
    "basin": "БДДР",
    "totalMm3": 15.5,
-   "availableMm3": 12.747,
-   "pct": 82.24,
-   "usefulPct": 81.01,
-   "inflow": 1.134,
-   "outflow": 0.671,
+   "availableMm3": 12.78,
+   "pct": 82.45,
+   "usefulPct": 81.24,
+   "inflow": 1.042,
+   "outflow": 0.66,
    "trend": "up",
    "history": [
     [
@@ -629,6 +637,10 @@
     [
      "2026-12-17",
      82.24
+    ],
+    [
+     "2026-12-18",
+     82.45
     ]
    ]
   },
@@ -636,11 +648,11 @@
    "name": "Христо Смирненски",
    "basin": "БДДР",
    "totalMm3": 27.7,
-   "availableMm3": 23.416,
-   "pct": 84.54,
-   "usefulPct": 81.77,
-   "inflow": 0.622,
-   "outflow": 0.768,
+   "availableMm3": 23.378,
+   "pct": 84.4,
+   "usefulPct": 81.61,
+   "inflow": 0.331,
+   "outflow": 0.769,
    "trend": "down",
    "history": [
     [
@@ -838,6 +850,10 @@
     [
      "2026-12-17",
      84.54
+    ],
+    [
+     "2026-12-18",
+     84.4
     ]
    ]
   },
@@ -845,11 +861,11 @@
    "name": "Йовковци",
    "basin": "БДДР",
    "totalMm3": 92.179,
-   "availableMm3": 78.239,
-   "pct": 84.88,
-   "usefulPct": 83.24,
-   "inflow": 0.026,
-   "outflow": 0.617,
+   "availableMm3": 78.162,
+   "pct": 84.79,
+   "usefulPct": 83.15,
+   "inflow": 0.03,
+   "outflow": 0.917,
    "trend": "down",
    "history": [
     [
@@ -1047,6 +1063,10 @@
     [
      "2026-12-17",
      84.88
+    ],
+    [
+     "2026-12-18",
+     84.79
     ]
    ]
   },
@@ -1054,11 +1074,11 @@
    "name": "Тича",
    "basin": "БДЧР",
    "totalMm3": 311.8,
-   "availableMm3": 237.045,
-   "pct": 76.02,
-   "usefulPct": 72.5,
-   "inflow": 0.417,
-   "outflow": 4.873,
+   "availableMm3": 236.695,
+   "pct": 75.91,
+   "usefulPct": 72.37,
+   "inflow": 0.146,
+   "outflow": 4.197,
    "trend": "down",
    "history": [
     [
@@ -1256,6 +1276,10 @@
     [
      "2026-12-17",
      76.02
+    ],
+    [
+     "2026-12-18",
+     75.91
     ]
    ]
   },
@@ -1263,11 +1287,11 @@
    "name": "Камчия",
    "basin": "БДЧР",
    "totalMm3": 233.55,
-   "availableMm3": 184.098,
-   "pct": 78.83,
-   "usefulPct": 73.07,
-   "inflow": 0.016,
-   "outflow": 2.562,
+   "availableMm3": 184.016,
+   "pct": 78.79,
+   "usefulPct": 73.03,
+   "inflow": 0.8,
+   "outflow": 2.57,
    "trend": "down",
    "history": [
     [
@@ -1465,6 +1489,10 @@
     [
      "2026-12-17",
      78.83
+    ],
+    [
+     "2026-12-18",
+     78.79
     ]
    ]
   },
@@ -1472,11 +1500,11 @@
    "name": "Ясна поляна",
    "basin": "БДЧР",
    "totalMm3": 32.32,
-   "availableMm3": 25.594,
-   "pct": 79.19,
-   "usefulPct": 72.85,
-   "inflow": 0.451,
-   "outflow": 0.417,
+   "availableMm3": 25.575,
+   "pct": 79.13,
+   "usefulPct": 72.77,
+   "inflow": 0.463,
+   "outflow": 0.405,
    "trend": "up",
    "history": [
     [
@@ -1674,6 +1702,10 @@
     [
      "2026-12-17",
      79.19
+    ],
+    [
+     "2026-12-18",
+     79.13
     ]
    ]
   },
@@ -1681,11 +1713,11 @@
    "name": "Асеновец",
    "basin": "БДИБР",
    "totalMm3": 28.2,
-   "availableMm3": 21.48,
-   "pct": 76.17,
-   "usefulPct": 74.35,
-   "inflow": 0.139,
-   "outflow": 0.509,
+   "availableMm3": 21.44,
+   "pct": 76.03,
+   "usefulPct": 74.2,
+   "inflow": 0.104,
+   "outflow": 0.567,
    "trend": "down",
    "history": [
     [
@@ -1883,6 +1915,10 @@
     [
      "2026-12-17",
      76.17
+    ],
+    [
+     "2026-12-18",
+     76.03
     ]
    ]
   },
@@ -1890,9 +1926,9 @@
    "name": "Боровица",
    "basin": "БДИБР",
    "totalMm3": 27.3,
-   "availableMm3": 26.615,
-   "pct": 97.49,
-   "usefulPct": 96.98,
+   "availableMm3": 26.63,
+   "pct": 97.55,
+   "usefulPct": 97.05,
    "inflow": 0.43,
    "outflow": 0.256,
    "trend": "up",
@@ -2092,6 +2128,10 @@
     [
      "2026-12-17",
      97.49
+    ],
+    [
+     "2026-12-18",
+     97.55
     ]
    ]
   },
@@ -2099,11 +2139,11 @@
    "name": "Студена",
    "basin": "БДЗБР",
    "totalMm3": 25.2,
-   "availableMm3": 16.21,
-   "pct": 64.33,
-   "usefulPct": 60.57,
-   "inflow": 0.215,
-   "outflow": 0.732,
+   "availableMm3": 16.174,
+   "pct": 64.18,
+   "usefulPct": 60.41,
+   "inflow": 0.321,
+   "outflow": 0.738,
    "trend": "down",
    "history": [
     [
@@ -2301,6 +2341,10 @@
     [
      "2026-12-17",
      64.33
+    ],
+    [
+     "2026-12-18",
+     64.18
     ]
    ]
   },
@@ -2308,11 +2352,11 @@
    "name": "Дяково",
    "basin": "БДЗБР",
    "totalMm3": 35.4,
-   "availableMm3": 16.895,
-   "pct": 47.73,
-   "usefulPct": 32.46,
-   "inflow": 0.023,
-   "outflow": 0.46,
+   "availableMm3": 16.845,
+   "pct": 47.58,
+   "usefulPct": 32.28,
+   "inflow": 0.012,
+   "outflow": 0.594,
    "trend": "down",
    "history": [
     [
@@ -2510,6 +2554,10 @@
     [
      "2026-12-17",
      47.73
+    ],
+    [
+     "2026-12-18",
+     47.58
     ]
    ]
   },
@@ -2518,9 +2566,9 @@
    "reserve": true,
    "basin": "БДЗБР",
    "totalMm3": 1.024,
-   "availableMm3": 0.661,
-   "pct": 64.58,
-   "usefulPct": 60.75,
+   "availableMm3": 0.64,
+   "pct": 62.45,
+   "usefulPct": 58.39,
    "inflow": null,
    "outflow": null,
    "trend": "down",
@@ -2720,6 +2768,10 @@
     [
      "2026-12-17",
      64.58
+    ],
+    [
+     "2026-12-18",
+     62.45
     ]
    ]
   },
@@ -2930,6 +2982,10 @@
     [
      "2026-12-17",
      51.79
+    ],
+    [
+     "2026-12-18",
+     51.79
     ]
    ]
   },
@@ -2941,9 +2997,9 @@
    "availableMm3": 19.935,
    "pct": 63.09,
    "usefulPct": 59.91,
-   "inflow": 0.578,
+   "inflow": 0.37,
    "outflow": 0.37,
-   "trend": "up",
+   "trend": "steady",
    "history": [
     [
      "2026-10-09",
@@ -3139,6 +3195,10 @@
     ],
     [
      "2026-12-17",
+     63.09
+    ],
+    [
+     "2026-12-18",
      63.09
     ]
    ]
@@ -3349,6 +3409,10 @@
     [
      "2026-12-17",
      26.99
+    ],
+    [
+     "2026-12-18",
+     26.99
     ]
    ]
   },
@@ -3359,9 +3423,9 @@
    "availableMm3": 9.898,
    "pct": 85.97,
    "usefulPct": 84.92,
-   "inflow": 0.046,
+   "inflow": 0.035,
    "outflow": 0.035,
-   "trend": "up",
+   "trend": "steady",
    "history": [
     [
      "2026-10-09",
@@ -3558,6 +3622,10 @@
     [
      "2026-12-17",
      85.97
+    ],
+    [
+     "2026-12-18",
+     85.97
     ]
    ]
   },
@@ -3565,11 +3633,11 @@
    "name": "Панчарево",
    "basin": "БДДР",
    "totalMm3": 6.465,
-   "availableMm3": 5.252,
-   "pct": 81.24,
-   "usefulPct": 75.57,
-   "inflow": 4.024,
-   "outflow": 3.44,
+   "availableMm3": 5.353,
+   "pct": 82.8,
+   "usefulPct": 77.6,
+   "inflow": 4.035,
+   "outflow": 2.868,
    "trend": "overflow",
    "history": [
     [
@@ -3767,6 +3835,10 @@
     [
      "2026-12-17",
      81.24
+    ],
+    [
+     "2026-12-18",
+     82.8
     ]
    ]
   },
@@ -3774,11 +3846,11 @@
    "name": "Ястребино",
    "basin": "БДДР",
    "totalMm3": 62.3,
-   "availableMm3": 41.855,
-   "pct": 67.18,
-   "usefulPct": 64.99,
-   "inflow": 0.544,
-   "outflow": 0.127,
+   "availableMm3": 41.928,
+   "pct": 67.3,
+   "usefulPct": 65.12,
+   "inflow": 0.949,
+   "outflow": 0.104,
    "trend": "up",
    "history": [
     [
@@ -3976,6 +4048,10 @@
     [
      "2026-12-17",
      67.18
+    ],
+    [
+     "2026-12-18",
+     67.3
     ]
    ]
   },
@@ -3986,9 +4062,9 @@
    "availableMm3": 10.563,
    "pct": 52.16,
    "usefulPct": 50.45,
-   "inflow": 0.313,
-   "outflow": 0.046,
-   "trend": "up",
+   "inflow": 0.035,
+   "outflow": 0.035,
+   "trend": "steady",
    "history": [
     [
      "2026-10-09",
@@ -4184,6 +4260,10 @@
     ],
     [
      "2026-12-17",
+     52.16
+    ],
+    [
+     "2026-12-18",
      52.16
     ]
    ]
@@ -4394,6 +4474,10 @@
     [
      "2026-12-17",
      23.2
+    ],
+    [
+     "2026-12-18",
+     23.2
     ]
    ]
   },
@@ -4401,12 +4485,12 @@
    "name": "Огоста",
    "basin": "БДДР",
    "totalMm3": 506,
-   "availableMm3": 203.88,
-   "pct": 40.29,
-   "usefulPct": 31.18,
-   "inflow": 5.88,
-   "outflow": 5.88,
-   "trend": "steady",
+   "availableMm3": 203.74,
+   "pct": 40.26,
+   "usefulPct": 31.15,
+   "inflow": 4.039,
+   "outflow": 5.66,
+   "trend": "down",
    "history": [
     [
      "2026-10-09",
@@ -4603,6 +4687,10 @@
     [
      "2026-12-17",
      40.29
+    ],
+    [
+     "2026-12-18",
+     40.26
     ]
    ]
   },
@@ -4610,12 +4698,12 @@
    "name": "Сопот",
    "basin": "БДДР",
    "totalMm3": 60.908,
-   "availableMm3": 35.239,
-   "pct": 57.86,
-   "usefulPct": 56.94,
-   "inflow": 1.331,
+   "availableMm3": 35.272,
+   "pct": 57.91,
+   "usefulPct": 56.99,
+   "inflow": 1.713,
    "outflow": 1.331,
-   "trend": "steady",
+   "trend": "up",
    "history": [
     [
      "2026-10-09",
@@ -4812,6 +4900,10 @@
     [
      "2026-12-17",
      57.86
+    ],
+    [
+     "2026-12-18",
+     57.91
     ]
    ]
   },
@@ -4819,9 +4911,9 @@
    "name": "Горни Дъбник",
    "basin": "БДДР",
    "totalMm3": 130,
-   "availableMm3": 53.984,
-   "pct": 41.53,
-   "usefulPct": 40.14,
+   "availableMm3": 54.156,
+   "pct": 41.66,
+   "usefulPct": 40.28,
    "inflow": 2.396,
    "outflow": 0.405,
    "trend": "up",
@@ -5021,6 +5113,10 @@
     [
      "2026-12-17",
      41.53
+    ],
+    [
+     "2026-12-18",
+     41.66
     ]
    ]
   },
@@ -5031,8 +5127,8 @@
    "availableMm3": 6.635,
    "pct": 26.02,
    "usefulPct": 15.4,
-   "inflow": 0.069,
-   "outflow": 0.069,
+   "inflow": 0.058,
+   "outflow": 0.058,
    "trend": "steady",
    "history": [
     [
@@ -5230,6 +5326,10 @@
     [
      "2026-12-17",
      26.02
+    ],
+    [
+     "2026-12-18",
+     26.02
     ]
    ]
   },
@@ -5237,11 +5337,11 @@
    "name": "Съединение",
    "basin": "БДЧР",
    "totalMm3": 12.81,
-   "availableMm3": 8.08,
-   "pct": 63.08,
-   "usefulPct": 58.18,
-   "inflow": 0.185,
-   "outflow": 0.081,
+   "availableMm3": 8.089,
+   "pct": 63.15,
+   "usefulPct": 58.26,
+   "inflow": 0.174,
+   "outflow": 0.069,
    "trend": "up",
    "history": [
     [
@@ -5439,6 +5539,10 @@
     [
      "2026-12-17",
      63.08
+    ],
+    [
+     "2026-12-18",
+     63.15
     ]
    ]
   },
@@ -5447,12 +5551,12 @@
    "alias": "Цонево",
    "basin": "БДЧР",
    "totalMm3": 330,
-   "availableMm3": 220.218,
-   "pct": 66.73,
-   "usefulPct": 64.47,
-   "inflow": 1.948,
+   "availableMm3": 220.07,
+   "pct": 66.69,
+   "usefulPct": 64.42,
+   "inflow": 0.235,
    "outflow": 1.948,
-   "trend": "steady",
+   "trend": "down",
    "history": [
     [
      "2026-10-09",
@@ -5649,6 +5753,10 @@
     [
      "2026-12-17",
      66.73
+    ],
+    [
+     "2026-12-18",
+     66.69
     ]
    ]
   },
@@ -5659,9 +5767,9 @@
    "availableMm3": 251.661,
    "pct": 62.92,
    "usefulPct": 59.91,
-   "inflow": 2.118,
-   "outflow": 7.916,
-   "trend": "down",
+   "inflow": 7.639,
+   "outflow": 7.639,
+   "trend": "steady",
    "history": [
     [
      "2026-10-09",
@@ -5857,6 +5965,10 @@
     ],
     [
      "2026-12-17",
+     62.92
+    ],
+    [
+     "2026-12-18",
      62.92
     ]
    ]
@@ -6067,6 +6179,10 @@
     [
      "2026-12-17",
      77.42
+    ],
+    [
+     "2026-12-18",
+     77.42
     ]
    ]
   },
@@ -6074,10 +6190,10 @@
    "name": "Домлян",
    "basin": "БДИБР",
    "totalMm3": 26.074,
-   "availableMm3": 6.574,
-   "pct": 25.21,
-   "usefulPct": 23.15,
-   "inflow": 0.533,
+   "availableMm3": 6.603,
+   "pct": 25.32,
+   "usefulPct": 23.26,
+   "inflow": 0.366,
    "outflow": 0.03,
    "trend": "up",
    "history": [
@@ -6276,6 +6392,10 @@
     [
      "2026-12-17",
      25.21
+    ],
+    [
+     "2026-12-18",
+     25.32
     ]
    ]
   },
@@ -6283,9 +6403,9 @@
    "name": "Пясъчник",
    "basin": "БДИБР",
    "totalMm3": 206.53,
-   "availableMm3": 48.698,
-   "pct": 23.58,
-   "usefulPct": 22.3,
+   "availableMm3": 48.756,
+   "pct": 23.61,
+   "usefulPct": 22.33,
    "inflow": 0.858,
    "outflow": 0.187,
    "trend": "up",
@@ -6485,6 +6605,10 @@
     [
      "2026-12-17",
      23.58
+    ],
+    [
+     "2026-12-18",
+     23.61
     ]
    ]
   },
@@ -6492,10 +6616,10 @@
    "name": "Тополница",
    "basin": "БДИБР",
    "totalMm3": 137.108,
-   "availableMm3": 50.862,
-   "pct": 37.1,
-   "usefulPct": 26.35,
-   "inflow": 4.375,
+   "availableMm3": 51.247,
+   "pct": 37.38,
+   "usefulPct": 26.68,
+   "inflow": 5.012,
    "outflow": 0.556,
    "trend": "up",
    "history": [
@@ -6694,6 +6818,10 @@
     [
      "2026-12-17",
      37.1
+    ],
+    [
+     "2026-12-18",
+     37.38
     ]
    ]
   },
@@ -6701,10 +6829,10 @@
    "name": "Тракиец",
    "basin": "БДИБР",
    "totalMm3": 114,
-   "availableMm3": 64.8,
-   "pct": 56.84,
-   "usefulPct": 45.33,
-   "inflow": 0.231,
+   "availableMm3": 64.74,
+   "pct": 56.79,
+   "usefulPct": 45.27,
+   "inflow": 0.116,
    "outflow": 0.81,
    "trend": "down",
    "history": [
@@ -6903,6 +7031,10 @@
     [
      "2026-12-17",
      56.84
+    ],
+    [
+     "2026-12-18",
+     56.79
     ]
    ]
   },
@@ -7112,6 +7244,10 @@
     [
      "2026-12-17",
      99.54
+    ],
+    [
+     "2026-12-18",
+     99.54
     ]
    ]
   },
@@ -7119,11 +7255,11 @@
    "name": "Александър Стамболийски",
    "basin": "БДДР",
    "totalMm3": 205.569,
-   "availableMm3": 148.047,
-   "pct": 72.02,
-   "usefulPct": 69,
-   "inflow": 5.65,
-   "outflow": 11.683,
+   "availableMm3": 147.527,
+   "pct": 71.77,
+   "usefulPct": 68.72,
+   "inflow": 9.164,
+   "outflow": 15.184,
    "trend": "down",
    "history": [
     [
@@ -7321,6 +7457,10 @@
     [
      "2026-12-17",
      72.02
+    ],
+    [
+     "2026-12-18",
+     71.77
     ]
    ]
   },
@@ -7331,8 +7471,8 @@
    "availableMm3": 67.655,
    "pct": 47.57,
    "usefulPct": 45.5,
-   "inflow": 3.207,
-   "outflow": 3.207,
+   "inflow": 3.31,
+   "outflow": 3.31,
    "trend": "steady",
    "history": [
     [
@@ -7530,6 +7670,10 @@
     [
      "2026-12-17",
      47.57
+    ],
+    [
+     "2026-12-18",
+     47.57
     ]
    ]
   },
@@ -7537,9 +7681,9 @@
    "name": "Белмекен",
    "basin": "БДИБР",
    "totalMm3": 144.036,
-   "availableMm3": 87.554,
-   "pct": 60.79,
-   "usefulPct": 59.72,
+   "availableMm3": 87.316,
+   "pct": 60.62,
+   "usefulPct": 59.55,
    "inflow": null,
    "outflow": null,
    "trend": "down",
@@ -7739,6 +7883,10 @@
     [
      "2026-12-17",
      60.79
+    ],
+    [
+     "2026-12-18",
+     60.62
     ]
    ]
   },
@@ -7746,12 +7894,12 @@
    "name": "Чаира",
    "basin": "БДИБР",
    "totalMm3": 5.5,
-   "availableMm3": 4.154,
-   "pct": 75.52,
-   "usefulPct": 67.41,
+   "availableMm3": 4.048,
+   "pct": 73.59,
+   "usefulPct": 64.84,
    "inflow": null,
    "outflow": null,
-   "trend": "up",
+   "trend": null,
    "history": [
     [
      "2026-10-09",
@@ -7948,6 +8096,10 @@
     [
      "2026-12-17",
      75.52
+    ],
+    [
+     "2026-12-18",
+     73.59
     ]
    ]
   },
@@ -7955,9 +8107,9 @@
    "name": "Голям Беглик",
    "basin": "БДИБР",
    "totalMm3": 62.111,
-   "availableMm3": 40.045,
-   "pct": 64.47,
-   "usefulPct": 62.06,
+   "availableMm3": 39.948,
+   "pct": 64.32,
+   "usefulPct": 61.9,
    "inflow": null,
    "outflow": null,
    "trend": "down",
@@ -8157,6 +8309,10 @@
     [
      "2026-12-17",
      64.47
+    ],
+    [
+     "2026-12-18",
+     64.32
     ]
    ]
   },
@@ -8164,9 +8320,9 @@
    "name": "Широка поляна",
    "basin": "БДИБР",
    "totalMm3": 23.98,
-   "availableMm3": 8.625,
-   "pct": 35.97,
-   "usefulPct": 25.75,
+   "availableMm3": 8.504,
+   "pct": 35.46,
+   "usefulPct": 25.16,
    "inflow": null,
    "outflow": null,
    "trend": "down",
@@ -8366,6 +8522,10 @@
     [
      "2026-12-17",
      35.97
+    ],
+    [
+     "2026-12-18",
+     35.46
     ]
    ]
   },
@@ -8373,11 +8533,11 @@
    "name": "Беглика",
    "basin": "БДИБР",
    "totalMm3": 1.554,
-   "availableMm3": 0.759,
-   "pct": 48.84,
-   "usefulPct": 39.4,
-   "inflow": 0.025,
-   "outflow": 0,
+   "availableMm3": 0.761,
+   "pct": 48.98,
+   "usefulPct": 39.57,
+   "inflow": 0.026,
+   "outflow": 0.001,
    "trend": "up",
    "history": [
     [
@@ -8575,6 +8735,10 @@
     [
      "2026-12-17",
      48.84
+    ],
+    [
+     "2026-12-18",
+     48.98
     ]
    ]
   },
@@ -8582,11 +8746,11 @@
    "name": "Тошков Чарк",
    "basin": "БДИБР",
    "totalMm3": 1.782,
-   "availableMm3": 0.849,
-   "pct": 47.62,
-   "usefulPct": 38.03,
-   "inflow": 0.154,
-   "outflow": 0.625,
+   "availableMm3": 0.842,
+   "pct": 47.23,
+   "usefulPct": 37.56,
+   "inflow": 0.169,
+   "outflow": 0.251,
    "trend": "down",
    "history": [
     [
@@ -8784,6 +8948,10 @@
     [
      "2026-12-17",
      47.62
+    ],
+    [
+     "2026-12-18",
+     47.23
     ]
    ]
   },
@@ -8791,11 +8959,11 @@
    "name": "Батак",
    "basin": "БДИБР",
    "totalMm3": 310.298,
-   "availableMm3": 204.216,
-   "pct": 65.81,
-   "usefulPct": 63.46,
-   "inflow": 4.746,
-   "outflow": 9.018,
+   "availableMm3": 203.939,
+   "pct": 65.72,
+   "usefulPct": 63.37,
+   "inflow": 4.886,
+   "outflow": 8.09,
    "trend": "down",
    "history": [
     [
@@ -8993,6 +9161,10 @@
     [
      "2026-12-17",
      65.81
+    ],
+    [
+     "2026-12-18",
+     65.72
     ]
    ]
   },
@@ -9000,11 +9172,11 @@
    "name": "Доспат",
    "basin": "БДЗБР",
    "totalMm3": 449.249,
-   "availableMm3": 306.702,
-   "pct": 68.27,
-   "usefulPct": 67.18,
-   "inflow": 3.658,
-   "outflow": 5.95,
+   "availableMm3": 306.306,
+   "pct": 68.18,
+   "usefulPct": 67.09,
+   "inflow": 1.32,
+   "outflow": 5.904,
    "trend": "down",
    "history": [
     [
@@ -9202,6 +9374,10 @@
     [
      "2026-12-17",
      68.27
+    ],
+    [
+     "2026-12-18",
+     68.18
     ]
    ]
   },
@@ -9209,11 +9385,11 @@
    "name": "Цанков камък",
    "basin": "БДИБР",
    "totalMm3": 110.708,
-   "availableMm3": 74.585,
-   "pct": 67.37,
-   "usefulPct": 54.57,
-   "inflow": 5.887,
-   "outflow": 7.526,
+   "availableMm3": 74.42,
+   "pct": 67.22,
+   "usefulPct": 54.36,
+   "inflow": 6.328,
+   "outflow": 8.237,
    "trend": "down",
    "history": [
     [
@@ -9411,6 +9587,10 @@
     [
      "2026-12-17",
      67.37
+    ],
+    [
+     "2026-12-18",
+     67.22
     ]
    ]
   },
@@ -9418,11 +9598,11 @@
    "name": "Въча",
    "basin": "БДИБР",
    "totalMm3": 226.12,
-   "availableMm3": 152.158,
-   "pct": 67.29,
-   "usefulPct": 63.31,
-   "inflow": 8.308,
-   "outflow": 1.711,
+   "availableMm3": 152.5,
+   "pct": 67.44,
+   "usefulPct": 63.48,
+   "inflow": 12.406,
+   "outflow": 8.448,
    "trend": "up",
    "history": [
     [
@@ -9620,6 +9800,10 @@
     [
      "2026-12-17",
      67.29
+    ],
+    [
+     "2026-12-18",
+     67.44
     ]
    ]
   },
@@ -9627,11 +9811,11 @@
    "name": "Кричим",
    "basin": "БДИБР",
    "totalMm3": 20.256,
-   "availableMm3": 19.555,
-   "pct": 96.54,
-   "usefulPct": 96.21,
-   "inflow": 1.438,
-   "outflow": 7.051,
+   "availableMm3": 19.364,
+   "pct": 95.6,
+   "usefulPct": 95.19,
+   "inflow": 8.422,
+   "outflow": 10.626,
    "trend": "down",
    "history": [
     [
@@ -9829,6 +10013,10 @@
     [
      "2026-12-17",
      96.54
+    ],
+    [
+     "2026-12-18",
+     95.6
     ]
    ]
   },
@@ -9836,11 +10024,11 @@
    "name": "Кърджали",
    "basin": "БДИБР",
    "totalMm3": 497.236,
-   "availableMm3": 305.582,
-   "pct": 61.46,
-   "usefulPct": 50.87,
-   "inflow": 9.145,
-   "outflow": 26.734,
+   "availableMm3": 303.953,
+   "pct": 61.13,
+   "usefulPct": 50.45,
+   "inflow": 6.849,
+   "outflow": 25.709,
    "trend": "down",
    "history": [
     [
@@ -10038,6 +10226,10 @@
     [
      "2026-12-17",
      61.46
+    ],
+    [
+     "2026-12-18",
+     61.13
     ]
    ]
   },
@@ -10045,11 +10237,11 @@
    "name": "Студен кладенец",
    "basin": "БДИБР",
    "totalMm3": 387.772,
-   "availableMm3": 238.727,
-   "pct": 61.56,
-   "usefulPct": 49.83,
-   "inflow": 33.746,
-   "outflow": 26.7,
+   "availableMm3": 238.93,
+   "pct": 61.62,
+   "usefulPct": 49.9,
+   "inflow": 30.077,
+   "outflow": 27.724,
    "trend": "up",
    "history": [
     [
@@ -10247,6 +10439,10 @@
     [
      "2026-12-17",
      61.56
+    ],
+    [
+     "2026-12-18",
+     61.62
     ]
    ]
   },
@@ -10254,11 +10450,11 @@
    "name": "Ивайловград",
    "basin": "БДИБР",
    "totalMm3": 156.702,
-   "availableMm3": 120.655,
-   "pct": 77,
-   "usefulPct": 62.91,
+   "availableMm3": 120.038,
+   "pct": 76.6,
+   "usefulPct": 62.27,
    "inflow": 28.506,
-   "outflow": 34.241,
+   "outflow": 35.645,
    "trend": "down",
    "history": [
     [
@@ -10456,6 +10652,10 @@
     [
      "2026-12-17",
      77
+    ],
+    [
+     "2026-12-18",
+     76.6
     ]
    ]
   },
@@ -10664,6 +10864,10 @@
     ],
     [
      "2026-12-17",
+     85.35
+    ],
+    [
+     "2026-12-18",
      85.35
     ]
    ]
