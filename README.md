@@ -12,3 +12,12 @@
 
 Полета: `pct` – % от общия обем, `usefulPct` – % от полезния обем, `availableMm3` /
 `totalMm3` – млн. м³, `inflow` / `outflow` – м³/сек, `trend` – up / down / steady / overflow.
+
+## Нова версия на приложението
+
+`app-version.json` – последната пусната версия на „Водоеми БГ“ (`version`, `code`, `url` към APK файла
+в [Releases](https://github.com/icaka0710-creator/vodoemibg-data/releases)). Приложението, инсталирано
+от APK файл, го проверява на няколко часа и показва „🆕 Има нова версия“. Обновява се с
+`node tools/publish-public.mjs X.Y.Z` от хранилището на приложението.
+
+**Последната версия за изтегляне:** https://github.com/icaka0710-creator/vodoemibg-data/releases/latest
